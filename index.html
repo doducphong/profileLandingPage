@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Do Duc Phong | Website Developer</title>
+    <meta
+      name="description"
+      content="A modern landing page introducing Do Duc Phong, a Website Developer and Backend Engineer with experience in Java, Spring Boot, React, and web applications."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+
+    <header class="navbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">DP</span>
+        <span>Do Duc Phong</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-secondary" type="button" data-modal-open="cvModal">View CV</button>
+        <a class="btn btn-ghost" href="CVDevWeb.pdf" target="_blank" rel="noreferrer">Download CV</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Backend Engineer • Website Developer</p>
+          <h1>
+            Hello, I’m
+            <span class="accent">Do Duc Phong</span>
+          </h1>
+          <p class="hero-text">
+            I build modern, high-performance, and scalable web systems using Java,
+            Spring Boot, NestJS, ReactJS, and other powerful backend technologies.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See Projects</a>
+            <button class="btn btn-accent" type="button" data-modal-open="cvModal">View CV</button>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+          <ul class="hero-highlights">
+            <li>⚡ Fast, secure, and scalable APIs</li>
+            <li>🧠 Strong self-learning and fast adaptation</li>
+            <li>🤝 Great team collaboration and responsibility</li>
+          </ul>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="terminal-card">
+            <div class="terminal-top">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="prompt">~</span> <span id="typing"></span><span class="cursor">|</span></p>
+              <ul>
+                <li>08/2025 - 06/2026: Backend Engineer at Xperc</li>
+                <li>Java, Spring Boot, RabbitMQ, SSE, PostgreSQL</li>
+                <li>GPA 3.49/4 - University of Transport and Communications</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Passionate about turning ideas into valuable web products</h2>
+        </div>
+        <div class="about-grid">
+          <article class="info-card reveal">
+            <h3>About Me</h3>
+            <p>
+              With nearly one year of experience in software development, I focus on
+              backend engineering and web development. I always prioritize code quality,
+              security, performance, and user experience.
+            </p>
+          </article>
+          <article class="info-card reveal">
+            <h3>Strengths</h3>
+            <ul class="check-list">
+              <li>Strong foundation in OOP, Clean Code, and Design Patterns</li>
+              <li>Proficient in REST APIs, ORM, SQL, and query optimization</li>
+              <li>Fast learner with strong adaptability to new technologies</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>My professional journey</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">08/2025 - 06/2026</p>
+              <h3>Backend Engineer (Java / Spring Boot)</h3>
+              <p class="company">Xperc — XCORP</p>
+              <ul>
+                <li>Designed an event-driven clone task workflow with RabbitMQ.</li>
+                <li>Built enterprise admin APIs and audit logging systems.</li>
+                <li>Optimized queries and maintained data consistency across related tables.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">2021 - 2025</p>
+              <h3>Education and skill development</h3>
+              <p class="company">University of Transport and Communications</p>
+              <ul>
+                <li>Major: Information Technology.</li>
+                <li>GPA 3.49/4 with a strong foundation in data structures and algorithms.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Technologies and stacks I work well with</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Backend</h3>
+            <p>Java, Spring Boot, Spring Security, NestJS, REST API</p>
+            <div class="progress"><span style="width: 92%"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Frontend</h3>
+            <p>ReactJS, NextJS, JavaScript, jQuery, Ajax</p>
+            <div class="progress"><span style="width: 84%"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Database</h3>
+            <p>PostgreSQL, MySQL, SQL Server, Redis</p>
+            <div class="progress"><span style="width: 88%"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <h3>DevOps & Tooling</h3>
+            <p>RabbitMQ, SSE, Docker, Kubernetes, Git, VS Code</p>
+            <div class="progress"><span style="width: 78%"></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Projects</p>
+          <h2>Products I have contributed to building</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3>Office Exam Evaluation System</h3>
+              <span>Personal Project</span>
+            </div>
+            <p>
+              An automated system for grading Word and Excel exams using FastAPI, NextJS, and PostgreSQL.
+            </p>
+            <ul>
+              <li>Built REST APIs, JWT auth, and exam management</li>
+              <li>Integrated reporting and analytics with Chart.js</li>
+            </ul>
+            <a href="https://github.com/doducphong/automaticScoring" target="_blank" rel="noreferrer">View repo →</a>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3>Backend e-reader</h3>
+              <span>Team Project</span>
+            </div>
+            <p>
+              An online reading platform with a clean backend architecture and stable APIs.
+            </p>
+            <ul>
+              <li>Designed database structures and APIs</li>
+              <li>Contributed to core feature development</li>
+            </ul>
+            <a href="https://github.com/dangquyitt/e-reader" target="_blank" rel="noreferrer">View repo →</a>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3>Store Management</h3>
+              <span>Team Project</span>
+            </div>
+            <p>
+              A desktop POS application for retail operations with backend and frontend support.
+            </p>
+            <ul>
+              <li>Built product, order, and user features</li>
+              <li>Supported database analysis and design</li>
+            </ul>
+            <a href="https://github.com/IT-K62-UTC2/JavaFX-Store" target="_blank" rel="noreferrer">View repo →</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="contact-card reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Feel free to connect if you want to work together</h2>
+          <p>
+            I’m always open to web, backend, and new technology-driven projects.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:doducphong21062003@gmail.com">doducphong21062003@gmail.com</a>
+            <a href="tel:+84378436733">+84 378 436 733</a>
+            <a href="https://github.com/doducphong" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Do Duc Phong. All rights reserved.</p>
+    </footer>
+
+    <div class="modal" id="cvModal" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3>My Resume</h3>
+          <div class="modal-actions">
+            <a class="btn btn-secondary" href="CVDevWeb.pdf" target="_blank" rel="noreferrer">Open in new tab</a>
+            <button class="modal-close" type="button" aria-label="Close CV preview">×</button>
+          </div>
+        </div>
+        <div class="pdf-frame">
+          <object class="pdf-viewer" data="CVDevWeb.pdf" type="application/pdf">
+            <div class="pdf-fallback">
+              <p>Your browser cannot preview the PDF inline.</p>
+              <a class="btn btn-primary" href="CVDevWeb.pdf" target="_blank" rel="noreferrer">Open PDF</a>
+            </div>
+          </object>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
